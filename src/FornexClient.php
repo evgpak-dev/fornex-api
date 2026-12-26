@@ -5,8 +5,8 @@ declare(strict_types=1);
 namespace LocalScoped\Fornex;
 
 use LocalScoped\Fornex\Config\FornexConfig;
-use LocalScoped\Fornex\EndpointInterface;
-use LocalScoped\Fornex\HttpClientInterface;
+use LocalScoped\Fornex\Contracts\EndpointInterface;
+use LocalScoped\Fornex\Contracts\HttpClientInterface;
 use SensitiveParameter;
 
 final readonly class FornexClient

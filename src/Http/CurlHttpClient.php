@@ -2,8 +2,9 @@
 
 declare(strict_types=1);
 
-namespace LocalScoped\Fornex;
+namespace LocalScoped\Fornex\Http;
 
+use LocalScoped\Fornex\Contracts\HttpClientInterface;
 use RuntimeException;
 
 class CurlHttpClient implements HttpClientInterface

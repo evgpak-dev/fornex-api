@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace LocalScoped\Fornex;
+namespace LocalScoped\Fornex\Contracts;
 
 interface EndpointInterface
 {

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace LocalScoped\Fornex;
+namespace LocalScoped\Fornex\Endpoints\Account;
 
-use Override;
+use LocalScoped\Fornex\Contracts\EndpointInterface;
 
 class GetBalanceEndpoint implements EndpointInterface
 {
