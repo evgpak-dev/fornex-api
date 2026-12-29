@@ -1,0 +1,16 @@
+{
+    "name": "localscoped/fornex",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "LocalScoped\\Fornex\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "EvgPak",
+            "email": "evgpak24@yandex.ru"
+        }
+    ],
+    "require": {}
+}
